@@ -15,7 +15,7 @@ import java.util.Scanner;
  *
  * @author ADMIN
  */
-public class RadioApp {
+public class RadioApp extends JFrame {
     private final List<NetUtils.NetItem> netItems = NetUtils.listMulticastInterfaces();
     private final RadioSender sender;
     private final RadioReceiver receiver;
